@@ -1,9 +1,9 @@
-#  PROBLEM DEFINITION
+> #  PROBLEM DEFINITION
 
 | S.NO | QUESTIONS | ANSWERS | CATEGORY |
 | ---- | -------- | ------- | -------- |
-| 1 | Size of machine |  | Constraint |
-| 2 |  |   |  |
+| 1 |  Size of machine |  | Constraint |
+| 2 | easy to use | yes | objective |
 | 3 | cost of machine | Rs 4000/- | constraint |
 | 3 | how many pattern it should be able to draw | 3-4 | constraint |
 | 4 |  |  |  |
